@@ -1,0 +1,13 @@
+import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+import { MenuComponent } from './menu/menu.component';
+
+@Component({
+  selector: 'app-our-menu',
+  imports: [CommonModule, MenuComponent],
+  templateUrl: './our-menu.component.html',
+  styleUrl: './our-menu.component.scss'
+})
+export class OurMenuComponent {
+
+}

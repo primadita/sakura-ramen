@@ -1,0 +1,23 @@
+.content{
+    padding: 120px 160px 8px 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    >div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        >img{
+            width: 24px;
+        }
+    }
+    >.maps{
+        width: 100%;
+        max-width: 1920px;
+        padding-top: 56px;
+        >iframe{
+            width: 100%;
+            height: calc(100dvh - 120px - 80px - 8px - 24px - 64px);
+        }
+    }
+}

@@ -1,0 +1,13 @@
+.content{
+    width: 100%;
+    max-width: 1920px;
+    padding: 120px 160px 120px 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    >div{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        }
+}

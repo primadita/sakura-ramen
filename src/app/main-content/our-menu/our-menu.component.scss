@@ -1,0 +1,26 @@
+section{
+    background: url('./../../../../public/assets/img/section_our_menu_bg.jpg');
+    background-size: cover;
+    >.content{
+        padding: 120px 160px 120px 160px;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        >div{
+            display: flex;
+            flex-direction: column;
+            gap: 56px;
+        }
+    }
+}
+
+
+.format-left{
+    display: flex;
+    flex-direction: row;
+}
+
+.format-right{
+    display: flex;
+    flex-direction: row-reverse;
+}

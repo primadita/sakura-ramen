@@ -1,1 +1,86 @@
-/* You can add global styles to this file, and also import other style files */
+// #region General
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    position: relative;
+}
+
+body{
+    font-size: 24px;
+    font-weight: normal;
+    font-family: 'Raleway';
+}
+
+a{
+    color: white;
+    font-family: 'Raleway';
+    cursor: pointer;
+}
+
+button{
+    cursor: pointer;
+}
+
+section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.content{
+    width: 100%;
+    max-width: 1920px;
+}
+// #endregion
+
+// #region FONTS
+@font-face {
+    font-family: 'Raleway';
+    font-weight: normal;
+    src: url('./../public/assets/fonts/Raleway-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: bold;
+    src: url('./../public/assets/fonts/Raleway-Bold.ttf');
+}
+@font-face {
+    font-family: 'Economica';
+    src: url('./../public/assets/fonts/Economica-Regular.ttf');
+}
+
+h1{
+    font-size: 96px;
+    font-family: 'Raleway';
+    font-weight: bold;
+    text-align: center;
+}
+
+h2{
+    font-size: 80px;
+    font-family: 'Raleway';
+    font-weight: bold;
+    color: #9f0908;
+    text-align: center;
+}
+
+h3{
+    font-family: 'Economica';
+    font-size: 56px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 8px;
+}
+
+.dishFont{
+    font-family: 'Raleway';
+    font-weight: bold;
+    font-size: 32px;
+    color: #675e54;
+    padding-top: 8px;
+}
+
